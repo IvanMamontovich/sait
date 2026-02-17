@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-gallery" data-page-title="title.gallery">
+
+<header>
+    <div class="logo" data-i18n="brand">Restaurant</div>
+    <button class="nav-toggle" type="button" aria-label="Menu" data-i18n-attr="aria-label:nav.toggle" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+<nav id="siteNav">
+      <a href="index.html" data-i18n="nav.home">Головна</a>
+      <a href="menu.html" data-i18n="nav.menu">Меню</a>
+      <a href="gallery.html" data-i18n="nav.gallery">Галерея</a>
+      <a href="booking.html" data-i18n="nav.booking">Бронювання</a>
+      <a href="hall.html" data-i18n="nav.hall">План залу</a>
+      <a href="schedule.html" data-i18n="nav.schedule">Розклад</a>
+      <a href="contacts.html" data-i18n="nav.contacts">Контакти</a>
+    </nav>
+
+    <div class="lang-menu" aria-label="Language menu">
+      <button class="lang-trigger" type="button" id="langTrigger" aria-haspopup="menu" aria-expanded="false">
+        <span class="lang-current">UA</span>
+        <span class="lang-caret" aria-hidden="true">▾</span>
+      </button>
+      <div class="lang-dropdown" role="menu" aria-labelledby="langTrigger" hidden>
+        <button class="lang-item" type="button" role="menuitem" data-lang="uk" data-i18n="lang.uk">Українська (UA)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="en" data-i18n="lang.en">English (EN)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="de" data-i18n="lang.de">Deutsch (DE)</button>
+              <button class="lang-item" type="button" role="menuitem" data-lang="vi" data-i18n="lang.vi">Tiếng Việt (VI)</button>
+</div>
+    </div>
+
+</header>
+
+<main>
+  <h1 data-i18n="gallery.title">Галерея</h1>
+  <p class="subtitle" data-i18n="gallery.subtitle">Кілька кадрів атмосфери, страв і простору</p>
+
+  <section class="gallery-toolbar card">
+    <div class="gallery-filters" role="tablist" data-i18n-attr="aria-label:gallery.filterLabel" aria-label="Фільтр галереї">
+    </div>
+
+    <div class="gallery-note">
+      <span data-i18n="gallery.note">Натисни на фото, щоб збільшити</span>
+    </div>
+  </section>
+
+  <section class="gallery-grid" data-i18n-attr="aria-label:gallery.gridLabel" aria-label="Галерея фото">
+    <!-- Using inline SVG placeholders so the gallery looks good offline -->
+    <!-- Interior -->
+    <button class="gallery-item" data-category="interior" data-title="Головний зал" data-i18n-title="gallery.item.mainhall" type="button" aria-label="Відкрити: Головний зал" data-i18n-attr="aria-label:gallery.open.gallery.item.mainhall">
+      <img alt="Головний зал" data-i18n-attr="alt:gallery.item.mainhall" loading="lazy"
+           src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop stop-color='%23f6efe3' offset='0'/><stop stop-color='%23efe4d3' offset='1'/></linearGradient></defs><rect width='100%25' height='100%25' fill='url(%23g)'/><text x='50%25' y='52%25' font-family='Inter,Arial' font-size='60' fill='%236a5547' text-anchor='middle'>Interior</text></svg>">
+      <span class="gallery-caption" data-i18n="gallery.item.mainhall">Головний зал</span>
+    </button>
+
+    <button class="gallery-item" data-category="interior" data-title="Тераса" data-i18n-title="gallery.item.terrace" type="button" aria-label="Відкрити: Тераса" data-i18n-attr="aria-label:gallery.open.gallery.item.terrace">
+      <img alt="Тераса" data-i18n-attr="alt:gallery.item.terrace" loading="lazy"
+           src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><rect width='100%25' height='100%25' fill='%23f6efe3'/><circle cx='70%25' cy='35%25' r='220' fill='%23efe4d3'/><text x='50%25' y='52%25' font-family='Inter,Arial' font-size='60' fill='%236a5547' text-anchor='middle'>Terrace</text></svg>">
+      <span class="gallery-caption" data-i18n="gallery.item.terrace">Тераса</span>
+    </button>
+
+    <!-- Food -->
+    <button class="gallery-item" data-category="food" data-title="Паста" data-i18n-title="gallery.item.pasta" type="button" aria-label="Відкрити: Паста" data-i18n-attr="aria-label:gallery.open.gallery.item.pasta">
+      <img alt="Паста" data-i18n-attr="alt:gallery.item.pasta" loading="lazy"
+           src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><rect width='100%25' height='100%25' fill='%23f6efe3'/><path d='M200 520 C420 260, 780 260, 1000 520' fill='none' stroke='%23b21f2d' stroke-width='18'/><text x='50%25' y='52%25' font-family='Inter,Arial' font-size='60' fill='%236a5547' text-anchor='middle'>Food</text></svg>">
+      <span class="gallery-caption" data-i18n="gallery.item.pasta">Паста</span>
+    </button>
+
+    <button class="gallery-item" data-category="food" data-title="Стейк" data-i18n-title="gallery.item.steak" type="button" aria-label="Відкрити: Стейк" data-i18n-attr="aria-label:gallery.open.gallery.item.steak">
+      <img alt="Стейк" data-i18n-attr="alt:gallery.item.steak" loading="lazy"
+           src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><rect width='100%25' height='100%25' fill='%23efe4d3'/><rect x='180' y='190' width='840' height='420' rx='80' fill='%23f6efe3'/><text x='50%25' y='52%25' font-family='Inter,Arial' font-size='60' fill='%236a5547' text-anchor='middle'>Steak</text></svg>">
+      <span class="gallery-caption" data-i18n="gallery.item.steak">Стейк</span>
+    </button>
+
+
+    <!-- Events -->
+    <button class="gallery-item" data-category="events" data-title="Жива музика" data-i18n-title="gallery.item.livemusic" type="button" aria-label="Відкрити: Жива музика" data-i18n-attr="aria-label:gallery.open.gallery.item.livemusic">
+      <img alt="Жива музика" data-i18n-attr="alt:gallery.item.livemusic" loading="lazy"
+           src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><defs><linearGradient id='e' x1='0' y1='1' x2='1' y2='0'><stop stop-color='%23efe4d3' offset='0'/><stop stop-color='%23f6efe3' offset='1'/></linearGradient></defs><rect width='100%25' height='100%25' fill='url(%23e)'/><text x='50%25' y='52%25' font-family='Inter,Arial' font-size='60' fill='%236a5547' text-anchor='middle'>Events</text></svg>">
+      <span class="gallery-caption" data-i18n="gallery.item.livemusic">Жива музика</span>
+    </button>
+  </section>
+
+  <div class="lightbox" hidden aria-hidden="true">
+    <div class="lightbox-backdrop" data-close tabindex="-1"></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Перегляд фото" data-i18n-attr="aria-label:gallery.lightbox">
+      <button class="lightbox-close" type="button" data-close aria-label="Закрити" data-i18n-attr="aria-label:gallery.close">×</button>
+      <img class="lightbox-img" alt="" />
+      <div class="lightbox-title"></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+    <span data-i18n="footer">© 2026 Restaurant. Усі права захищено.</span>
+  </footer>
+
+<script>
+  // Simple filter chips
+  const chips = document.querySelectorAll('.chip');
+  const items = document.querySelectorAll('.gallery-item');
+
+  function setChipActive(btn) {
+    chips.forEach(b => {
+      const is = b === btn;
+      b.classList.toggle('is-active', is);
+    });
+  }
+
+  chips.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const f = btn.dataset.filter;
+      setChipActive(btn);
+      items.forEach(it => {
+        const show = (f === 'all') || (it.dataset.category === f);
+        it.hidden = !show;
+      });
+    });
+  });
+
+  // Lightbox
+  const lightbox = document.querySelector('.lightbox');
+  const lbImg = document.querySelector('.lightbox-img');
+  const lbTitle = document.querySelector('.lightbox-title');
+
+  function openLightbox(imgSrc, title, alt) {
+    lbImg.src = imgSrc;
+    lbImg.alt = alt || title || '';
+    lbTitle.textContent = title || '';
+    lightbox.hidden = false;
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    lightbox.hidden = true;
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  items.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const img = btn.querySelector('img');
+      openLightbox(img.src, btn.dataset.title, img.alt);
+    });
+  });
+
+  lightbox.addEventListener('click', (e) => {
+    if (e.target.matches('[data-close]')) closeLightbox();
+  });
+  window.addEventListener('keydown', (e) => {
+    if (!lightbox.hidden && e.key === 'Escape') closeLightbox();
+  });
+</script>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-menu" data-page-title="title.menu">
+  <header>
+    <div class="logo" data-i18n="brand">Restaurant</div>
+    <button class="nav-toggle" type="button" aria-label="Menu" data-i18n-attr="aria-label:nav.toggle" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+<nav id="siteNav">
+      <a href="index.html" data-i18n="nav.home">Головна</a>
+      <a href="menu.html" data-i18n="nav.menu">Меню</a>
+      <a href="gallery.html" data-i18n="nav.gallery">Галерея</a>
+      <a href="booking.html" data-i18n="nav.booking">Бронювання</a>
+      <a href="hall.html" data-i18n="nav.hall">План залу</a>
+      <a href="schedule.html" data-i18n="nav.schedule">Розклад</a>
+      <a href="contacts.html" data-i18n="nav.contacts">Контакти</a>
+    </nav>
+
+    <div class="lang-menu" aria-label="Language menu">
+      <button class="lang-trigger" type="button" id="langTrigger" aria-haspopup="menu" aria-expanded="false">
+        <span class="lang-current">UA</span>
+        <span class="lang-caret" aria-hidden="true">▾</span>
+      </button>
+      <div class="lang-dropdown" role="menu" aria-labelledby="langTrigger" hidden>
+        <button class="lang-item" type="button" role="menuitem" data-lang="uk" data-i18n="lang.uk">Українська (UA)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="en" data-i18n="lang.en">English (EN)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="de" data-i18n="lang.de">Deutsch (DE)</button>
+              <button class="lang-item" type="button" role="menuitem" data-lang="vi" data-i18n="lang.vi">Tiếng Việt (VI)</button>
+</div>
+    </div>
+
+</header>
+
+  <main>
+    <h1 data-i18n="menu.title">Меню</h1>
+    <p class="subtitle" data-i18n="menu.subtitle">Свіжі страви, приготовані з якісних інгредієнтів</p>
+
+    <section class="category">
+      <h2 data-i18n="menu.cat.starters">Закуски</h2>
+      <div class="items">
+        <div class="item">
+          <div class="item-info">
+            <h3 data-i18n="menu.item.bruschetta.name">Брускета з томатами</h3>
+            <p data-i18n="menu.item.bruschetta.desc">Хрумкий хліб, свіжі томати, базилік</p>
+          </div>
+          <div class="price">120 ₴</div>
+        </div>
+        <div class="item">
+          <div class="item-info">
+            <h3 data-i18n="menu.item.cheeseboard.name">Сирна тарілка</h3>
+            <p data-i18n="menu.item.cheeseboard.desc">Асорті сирів, горіхи, мед</p>
+          </div>
+          <div class="price">210 ₴</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="category">
+      <h2 data-i18n="menu.cat.mains">Основні страви</h2>
+      <div class="items">
+        <div class="item">
+          <div class="item-info">
+            <h3 data-i18n="menu.item.steak.name">Стейк з яловичини</h3>
+            <p data-i18n="menu.item.steak.desc">Соковитий стейк, овочі гриль</p>
+          </div>
+          <div class="price">420 ₴</div>
+        </div>
+        <div class="item">
+          <div class="item-info">
+            <h3 data-i18n="menu.item.carbonara.name">Паста Карбонара</h3>
+            <p data-i18n="menu.item.carbonara.desc">Бекон, вершковий соус, пармезан</p>
+          </div>
+          <div class="price">260 ₴</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="category">
+      <h2 data-i18n="menu.cat.drinks">Напої</h2>
+      <div class="items">
+        <div class="item">
+          <div class="item-info">
+            <h3 data-i18n="menu.item.espresso.name">Еспресо</h3>
+            <p data-i18n="menu.item.espresso.desc">100% арабіка</p>
+          </div>
+          <div class="price">60 ₴</div>
+        </div>
+        <div class="item">
+          <div class="item-info">
+            <h3 data-i18n="menu.item.lemonade.name">Домашній лимонад</h3>
+            <p data-i18n="menu.item.lemonade.desc">Лимон, мʼята, цукор</p>
+          </div>
+          <div class="price">90 ₴</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span data-i18n="footer">© 2026 Restaurant. Усі права захищено.</span>
+  </footer>
+  
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-home" data-page-title="title.home">
+
+  <header>
+    <div class="logo" data-i18n="brand">Restaurant</div>
+    <button class="nav-toggle" type="button" aria-label="Menu" data-i18n-attr="aria-label:nav.toggle" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+<nav id="siteNav">
+      <a href="index.html" data-i18n="nav.home">Головна</a>
+      <a href="menu.html" data-i18n="nav.menu">Меню</a>
+      <a href="gallery.html" data-i18n="nav.gallery">Галерея</a>
+      <a href="booking.html" data-i18n="nav.booking">Бронювання</a>
+      <a href="hall.html" data-i18n="nav.hall">План залу</a>
+      <a href="schedule.html" data-i18n="nav.schedule">Розклад</a>
+      <a href="contacts.html" data-i18n="nav.contacts">Контакти</a>
+    </nav>
+
+    <div class="lang-menu" aria-label="Language menu">
+      <button class="lang-trigger" type="button" id="langTrigger" aria-haspopup="menu" aria-expanded="false">
+        <span class="lang-current">UA</span>
+        <span class="lang-caret" aria-hidden="true">▾</span>
+      </button>
+      <div class="lang-dropdown" role="menu" aria-labelledby="langTrigger" hidden>
+        <button class="lang-item" type="button" role="menuitem" data-lang="uk" data-i18n="lang.uk">Українська (UA)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="en" data-i18n="lang.en">English (EN)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="de" data-i18n="lang.de">Deutsch (DE)</button>
+              <button class="lang-item" type="button" role="menuitem" data-lang="vi" data-i18n="lang.vi">Tiếng Việt (VI)</button>
+</div>
+    </div>
+
+</header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1 data-i18n="home.title">Сучасний ресторанний сервіс</h1>
+        <p data-i18n="home.subtitle">
+          Онлайн-бронювання столиків, актуальна доступність та зручне
+          планування посадки гостей у режимі реального часу.
+        </p>
+        <a href="booking.html" class="btn" data-i18n="home.cta">Забронювати столик</a>
+      </div>
+
+      <div class="card hours-card">
+        <h2 data-i18n="hours.title">Години роботи</h2>
+        <div class="hours-table" aria-label="Години роботи" data-i18n-attr="aria-label:hours.aria">
+          <div class="hours-row"><span data-i18n="hours.weekdays">Пн–Пт</span><strong>10:00 – 22:00</strong></div>
+          <div class="hours-row"><span data-i18n="hours.sat">Сб</span><strong>10:00 – 23:00</strong></div>
+          <div class="hours-row"><span data-i18n="hours.sun">Нд</span><strong>10:00 – 22:00</strong></div>
+        </div>
+        <div class="hours-meta">
+          <span data-i18n="hours.addressLabel">Адреса:</span> м. Київ, вул. Прикладна, 12
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="card feature">
+        <h3 data-i18n="home.f1.title">Онлайн-бронювання</h3>
+        <p data-i18n="home.f1.text">Швидкий вибір дати, часу та кількості гостей без дзвінків.</p>
+      </div>
+      <div class="card feature">
+        <h3 data-i18n="home.f2.title">Реальний час</h3>
+        <p data-i18n="home.f2.text">Актуальний статус столиків та відсутність подвійних бронювань.</p>
+      </div>
+      <div class="card feature">
+        <h3 data-i18n="home.f3.title">Комфорт гостей</h3>
+        <p data-i18n="home.f3.text">Автоматичний підбір столу відповідно до кількості гостей.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span data-i18n="footer">© 2026 Restaurant. Усі права захищено.</span>
+  </footer>
+
+  
+<script src="main.js"></script>
+</body>
+</html>

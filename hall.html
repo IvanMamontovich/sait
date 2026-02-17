@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-hall" data-page-title="title.hall">
+<header>
+    <div class="logo" data-i18n="brand">Restaurant</div>
+    <button class="nav-toggle" type="button" aria-label="Menu" data-i18n-attr="aria-label:nav.toggle" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+<nav id="siteNav">
+      <a href="index.html" data-i18n="nav.home">Головна</a>
+      <a href="menu.html" data-i18n="nav.menu">Меню</a>
+      <a href="gallery.html" data-i18n="nav.gallery">Галерея</a>
+      <a href="booking.html" data-i18n="nav.booking">Бронювання</a>
+      <a href="hall.html" data-i18n="nav.hall">План залу</a>
+      <a href="schedule.html" data-i18n="nav.schedule">Розклад</a>
+      <a href="contacts.html" data-i18n="nav.contacts">Контакти</a>
+    </nav>
+
+    <div class="lang-menu" aria-label="Language menu">
+      <button class="lang-trigger" type="button" id="langTrigger" aria-haspopup="menu" aria-expanded="false">
+        <span class="lang-current">UA</span>
+        <span class="lang-caret" aria-hidden="true">▾</span>
+      </button>
+      <div class="lang-dropdown" role="menu" aria-labelledby="langTrigger" hidden>
+        <button class="lang-item" type="button" role="menuitem" data-lang="uk" data-i18n="lang.uk">Українська (UA)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="en" data-i18n="lang.en">English (EN)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="de" data-i18n="lang.de">Deutsch (DE)</button>
+              <button class="lang-item" type="button" role="menuitem" data-lang="vi" data-i18n="lang.vi">Tiếng Việt (VI)</button>
+</div>
+    </div>
+
+</header>
+
+<main>
+  <h1 data-i18n="hall.title">План залу</h1>
+  <p class="subtitle"><span data-i18n="hall.subtitle">Актуальний стан столиків на сьогодні</span></p>
+
+  <div class="legend">
+    <span><div class="dot" style="background:var(--free)"></div> <span data-i18n="hall.free">Вільний</span></span>
+    <span><div class="dot" style="background:var(--reserved)"></div> <span data-i18n="hall.reserved">Зарезервований</span></span>
+    <span><div class="dot" style="background:var(--busy)"></div> <span data-i18n="hall.busy">Зайнятий</span></span>
+    <span><div class="dot" style="background:var(--disabled)"></div> <span data-i18n="hall.disabled">Недоступний</span></span>
+  </div>
+
+  <section class="hall" aria-label="План залу" data-i18n-attr="aria-label:hall.aria">
+    <div class="table free">
+      <h3 data-i18n-template="hall.tableTitle" data-n="1">Стіл №1</h3><p data-i18n-template="hall.seats" data-seats="2">2 місця</p>
+    </div>
+    <div class="table busy">
+      <h3 data-i18n-template="hall.tableTitle" data-n="2">Стіл №2</h3><p data-i18n-template="hall.seats" data-seats="4">4 місця</p>
+    </div>
+    <div class="table reserved">
+      <h3 data-i18n-template="hall.tableTitle" data-n="3">Стіл №3</h3><p data-i18n-template="hall.seats" data-seats="4">4 місця</p>
+    </div>
+    <div class="table free">
+      <h3 data-i18n-template="hall.tableTitle" data-n="4">Стіл №4</h3><p data-i18n-template="hall.seats" data-seats="2">2 місця</p>
+    </div>
+    <div class="table disabled">
+      <h3 data-i18n-template="hall.tableTitle" data-n="5">Стіл №5</h3><p data-i18n-template="hall.seats" data-seats="6">6 місця</p>
+    </div>
+    <div class="table free">
+      <h3 data-i18n-template="hall.tableTitle" data-n="6">Стіл №6</h3><p data-i18n-template="hall.seats" data-seats="4">4 місця</p>
+    </div>
+    <div class="table reserved">
+      <h3 data-i18n-template="hall.tableTitle" data-n="7">Стіл №7</h3><p data-i18n-template="hall.seats" data-seats="2">2 місця</p>
+    </div>
+    <div class="table free">
+      <h3 data-i18n-template="hall.tableTitle" data-n="8">Стіл №8</h3><p data-i18n-template="hall.seats" data-seats="4">4 місця</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+    <span data-i18n="footer">© 2026 Restaurant. Усі права захищено.</span>
+  </footer>
+
+<script src="main.js"></script>
+</body>
+</html>

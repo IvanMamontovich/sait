@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-schedule" data-page-title="title.schedule">
+
+<header>
+    <div class="logo" data-i18n="brand">Restaurant</div>
+    <button class="nav-toggle" type="button" aria-label="Menu" data-i18n-attr="aria-label:nav.toggle" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+<nav id="siteNav">
+      <a href="index.html" data-i18n="nav.home">Головна</a>
+      <a href="menu.html" data-i18n="nav.menu">Меню</a>
+      <a href="gallery.html" data-i18n="nav.gallery">Галерея</a>
+      <a href="booking.html" data-i18n="nav.booking">Бронювання</a>
+      <a href="hall.html" data-i18n="nav.hall">План залу</a>
+      <a href="schedule.html" data-i18n="nav.schedule">Розклад</a>
+      <a href="contacts.html" data-i18n="nav.contacts">Контакти</a>
+    </nav>
+
+    <div class="lang-menu" aria-label="Language menu">
+      <button class="lang-trigger" type="button" id="langTrigger" aria-haspopup="menu" aria-expanded="false">
+        <span class="lang-current">UA</span>
+        <span class="lang-caret" aria-hidden="true">▾</span>
+      </button>
+      <div class="lang-dropdown" role="menu" aria-labelledby="langTrigger" hidden>
+        <button class="lang-item" type="button" role="menuitem" data-lang="uk" data-i18n="lang.uk">Українська (UA)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="en" data-i18n="lang.en">English (EN)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="de" data-i18n="lang.de">Deutsch (DE)</button>
+              <button class="lang-item" type="button" role="menuitem" data-lang="vi" data-i18n="lang.vi">Tiếng Việt (VI)</button>
+</div>
+    </div>
+
+</header>
+
+<main>
+  <div class="schedule-head">
+    <div>
+      <h1 data-i18n="schedule.title">Розклад бронювань</h1>
+      <p class="subtitle" data-i18n="schedule.subtitle">Макет перегляду бронювань за день або тиждень.</p>
+    </div>
+
+    <div class="schedule-controls card">
+      <div class="control">
+        <label for="schDate" data-i18n="schedule.date">Дата</label>
+        <div class="input-wrap"><span class="field-icon" aria-hidden="true">📅</span><input type="date" id="schDate"></div>
+      </div>
+      <div class="control">
+        <label for="schRoom" data-i18n="schedule.room">Зал</label>
+        <div class="input-wrap"><span class="field-icon" aria-hidden="true">🏠</span><select id="schRoom">
+          <option value="main" data-i18n="schedule.roomMain">Основний зал</option>
+          <option value="terrace" data-i18n="schedule.roomTerrace">Тераса</option>
+        </select></div>
+      </div>
+
+      <div class="view-switch" role="tablist" aria-label="Перемикач виду" data-i18n-attr="aria-label:schedule.viewSwitch" data-i18n-attr="aria-label:schedule.viewSwitch">
+      </div>
+    </div>
+  </div>
+
+  <!-- Day timeline -->
+  <section class="schedule card" id="dayView" aria-label="Розклад на день" data-i18n-attr="aria-label:schedule.dayAria">
+    <div class="schedule-legend">
+      <span class="pill pill-reserved" data-i18n="schedule.legend.reserved">бронювання</span>
+      <span class="pill pill-blocked" data-i18n="schedule.legend.blocked">буфер/блок</span>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-head">
+        <div class="th time-col" data-i18n="schedule.time">Час</div>
+        <div class="th" data-i18n-template="schedule.table" data-n="1">Стіл 1</div>
+        <div class="th" data-i18n-template="schedule.table" data-n="2">Стіл 2</div>
+        <div class="th" data-i18n-template="schedule.table" data-n="3">Стіл 3</div>
+        <div class="th" data-i18n-template="schedule.table" data-n="4">Стіл 4</div>
+      </div>
+
+      <div class="timeline-body" id="timelineBody">
+        <!-- JS inserts rows -->
+      </div>
+    </div>
+
+    <div class="schedule-note">
+      <span data-i18n="schedule.note">Порада: цей макет легко підключити до реальних даних бронювань.</span>
+    </div>
+  </section>
+
+  <!-- Week calendar -->
+  <section class="schedule card" id="weekView" hidden aria-label="Розклад на тиждень" data-i18n-attr="aria-label:schedule.weekAria" data-i18n-attr="aria-label:schedule.weekAria">
+    <div class="week-grid" id="weekGrid">
+      <!-- JS inserts days -->
+    </div>
+  </section>
+
+</main>
+
+<footer>
+    <span data-i18n="footer">© 2026 Restaurant. Усі права захищено.</span>
+  </footer>
+
+<script src="main.js"></script>
+</body>
+</html>

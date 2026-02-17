@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+
+  
+</head>
+<body class="page-contacts" data-page-title="title.contacts">
+
+  <header>
+    <div class="logo" data-i18n="brand">Restaurant</div>
+    <button class="nav-toggle" type="button" aria-label="Menu" data-i18n-attr="aria-label:nav.toggle" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+<nav id="siteNav">
+      <a href="index.html" data-i18n="nav.home">Головна</a>
+      <a href="menu.html" data-i18n="nav.menu">Меню</a>
+      <a href="gallery.html" data-i18n="nav.gallery">Галерея</a>
+      <a href="booking.html" data-i18n="nav.booking">Бронювання</a>
+      <a href="hall.html" data-i18n="nav.hall">План залу</a>
+      <a href="schedule.html" data-i18n="nav.schedule">Розклад</a>
+      <a href="contacts.html" data-i18n="nav.contacts">Контакти</a>
+    </nav>
+
+    <div class="lang-menu" aria-label="Language menu">
+      <button class="lang-trigger" type="button" id="langTrigger" aria-haspopup="menu" aria-expanded="false">
+        <span class="lang-current">UA</span>
+        <span class="lang-caret" aria-hidden="true">▾</span>
+      </button>
+      <div class="lang-dropdown" role="menu" aria-labelledby="langTrigger" hidden>
+        <button class="lang-item" type="button" role="menuitem" data-lang="uk" data-i18n="lang.uk">Українська (UA)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="en" data-i18n="lang.en">English (EN)</button>
+        <button class="lang-item" type="button" role="menuitem" data-lang="de" data-i18n="lang.de">Deutsch (DE)</button>
+              <button class="lang-item" type="button" role="menuitem" data-lang="vi" data-i18n="lang.vi">Tiếng Việt (VI)</button>
+</div>
+    </div>
+
+</header>
+
+  <main>
+    <h2 class="page-title" data-i18n="contacts.title">Контакти</h2>
+    <p class="page-subtitle" data-i18n="contacts.subtitle">Звʼяжіться з нами або завітайте особисто</p>
+
+    <section class="contacts-grid">
+      <div class="card">
+        <h2 data-i18n="contacts.info">Інформація</h2>
+        <div class="contact-item">📍 <span data-i18n="contacts.addressLabel">Адреса</span>: <span>м. Київ, вул. Прикладна 12</span></div>
+        <div class="contact-item">📞 <span data-i18n="contacts.phoneLabel">Телефон</span>: <span>+380 67 123 45 67</span></div>
+        <div class="contact-item">✉️ <span data-i18n="contacts.emailLabel">Email</span>: <span>info@restaurant.ua</span></div>
+        <div class="contact-item">🕒 <span data-i18n="hours.title">Години роботи</span>: <span>10:00 – 22:00</span></div>
+      </div>
+
+      <div class="card">
+        <h2 data-i18n="contacts.write">Написати нам</h2>
+        <form>
+          <input type="text" data-i18n-placeholder="contacts.phName" placeholder="Ваше імʼя" required />
+          <input type="email" placeholder="Email" required />
+          <textarea data-i18n-placeholder="contacts.phMsg" placeholder="Повідомлення" required></textarea>
+          <button class="btn" type="submit"><span data-i18n="contacts.send">Надіслати</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span data-i18n="footer">© 2026 Restaurant. Усі права захищено.</span>
+  </footer>
+
+<script src="main.js"></script>
+</body>
+</html>
